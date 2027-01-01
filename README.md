@@ -550,3 +550,6 @@ Commit under your own name only. Don't add a `Co-Authored-By` line for a model, 
 ## License
 
 MIT © Coldtea
+
+
+> Made with ❤️
